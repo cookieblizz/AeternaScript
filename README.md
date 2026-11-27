@@ -6,7 +6,10 @@ Inspired by my cat, Athens
 
 Q&A:
 
-1. What is AeternaScript?                                                                                   AeternaScript is a programming language that's gonna be used to build AeternaOS and Aeterna apps only
+1. What is AeternaScript?
+AeternaScript is a programming language that's gonna be used to build AeternaOS and Aeterna apps only
 
-2. Is it easy to use and learn?                                                                                        It is very accessible for everyone and very easy to learn
-                                                                                                                Copyright © Cookieblizz 2026, All rights reserved.
+3. Is it easy to use and learn?
+It is very accessible for everyone and very easy to learn
+
+Copyright © Cookieblizz 2026, All rights reserved.
