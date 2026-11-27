@@ -21,3 +21,15 @@ AeternaScript:
 
 clickable[write("hello)]
 ```
+
+3. THE ' EXECUTE ' COMMAND
+
+The ' execute ' command executes something after a button is pressed
+
+Example:
+
+```
+AeternaScript:
+
+clickable[write("hello)]
+| execute[write("hi, how are you?")]
