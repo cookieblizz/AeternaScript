@@ -4,5 +4,8 @@ the ' write ' command makes AeternaScript write something, like the ' print ' co
 
 example: 
 
-AeternaScript
+```
+AeternaScript:
+
 write("hello")
+```
