@@ -33,3 +33,28 @@ AeternaScript:
 
 clickable[write("hello)]
 | execute[write("hi, how are you?")]
+```
+
+4. THE ' REM ' COMMAND
+
+The ' rem ' command makes code remember something, it works like the ' var ' command
+
+Example:
+
+```
+AeternaScript.
+
+rem[name]
+```
+
+5. THE ' INPUT ' COMMAND
+
+The ' input ' command makes you write something
+
+Example:
+
+```
+AeternaScript:
+
+input[what's your name?(rem[name])]
+```
